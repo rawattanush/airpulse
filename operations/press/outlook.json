@@ -513,23 +513,9 @@
    "source": "splash247",
    "status": "ACTIVE",
    "url": "https://splash247.com/hormuz-attacks-spread-deeper-into-the-gulf/"
-  },
-  {
-   "direction": 1,
-   "event_type": "AIR_CARGO_DEMAND_SURGE",
-   "first_reported": "2026-10-30T09:39:06Z",
-   "group": "cargo_demand_shock",
-   "last_reported": "2026-10-30T09:39:06Z",
-   "organisations": [],
-   "places": [],
-   "reports": 1,
-   "severity": 2,
-   "source": "aircargoweek",
-   "status": "ACTIVE",
-   "url": "https://aircargoweek.com/air-cargo-demand-rises-7-7-percent-in-september-as-fuel-costs-bite/"
   }
  ],
- "events_in_window": 33,
+ "events_in_window": 32,
  "experimental": true,
  "issuance_date": "2026-09-16",
  "model": {
@@ -540,30 +526,30 @@
   "window_days": 30
  },
  "news_adjusted": {
-  "articles_in_window": 897,
-  "as_of": "2026-11-28T16:10:35Z",
+  "articles_in_window": 862,
+  "as_of": "2026-11-29T16:13:45Z",
   "by_group": [
    {
     "group": "geopolitical_shock",
     "label": "Geopolitical events",
     "shift_points": {
-     "down": 6.3,
-     "flat": 14.5,
-     "up": -20.8
+     "down": 7.2,
+     "flat": 12.6,
+     "up": -19.8
     },
     "usual": 0.1104,
-    "value": 0.548
+    "value": 0.5703
    },
    {
     "group": "maritime_disruption",
     "label": "Disruption at sea",
     "shift_points": {
-     "down": -0.9,
-     "flat": -26.0,
-     "up": 26.8
+     "down": -2.3,
+     "flat": -25.4,
+     "up": 27.7
     },
     "usual": 0.1084,
-    "value": 0.7154
+    "value": 0.7445
    },
    {
     "group": "airspace_disruption",
@@ -580,9 +566,9 @@
     "group": "air_capacity_shock",
     "label": "Air cargo capacity",
     "shift_points": {
-     "down": 1.0,
-     "flat": 6.9,
-     "up": -7.9
+     "down": 1.3,
+     "flat": 5.9,
+     "up": -7.3
     },
     "usual": -0.0837,
     "value": 0.0
@@ -591,12 +577,12 @@
     "group": "cargo_demand_shock",
     "label": "Cargo demand",
     "shift_points": {
-     "down": 0.1,
-     "flat": 2.4,
-     "up": -2.4
+     "down": -0.1,
+     "flat": -1.0,
+     "up": 1.0
     },
     "usual": 0.0133,
-    "value": 0.0442
+    "value": 0.0
    },
    {
     "group": "airfreight_rate_signal",
@@ -612,14 +598,14 @@
   ],
   "prediction": "UP",
   "probabilities": {
-   "down": 0.24516933470454536,
-   "flat": 0.18505333182539913,
-   "up": 0.5697773334700555
+   "down": 0.2424519347181093,
+   "flat": 0.15504916252137582,
+   "up": 0.6024989027605149
   },
   "shift_points": {
-   "down": -1.8,
-   "flat": -18.3,
-   "up": 20.1
+   "down": -2.1,
+   "flat": -21.3,
+   "up": 23.4
   }
  },
  "official_forecaster": "BL-SEA",
@@ -633,10 +619,10 @@
    "to": "2026-11-05T15:10:10Z"
   },
   "press_splash247": {
-   "articles": 1221,
-   "from": "2026-10-14T08:15:28Z",
-   "retrieved_at": "2026-11-28T16:10:35Z",
-   "to": "2026-11-28T08:38:34Z"
+   "articles": 1196,
+   "from": "2026-10-15T08:15:25Z",
+   "retrieved_at": "2026-11-29T16:13:45Z",
+   "to": "2026-11-29T00:17:05Z"
   }
  },
  "target_period": "2026-09"
