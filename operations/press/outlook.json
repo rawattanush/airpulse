@@ -10,6 +10,22 @@
  "events": [
   {
    "direction": 1,
+   "event_type": "MILITARY_ATTACK",
+   "first_reported": "2026-11-30T06:00:01Z",
+   "group": "geopolitical_shock",
+   "last_reported": "2026-11-30T06:00:01Z",
+   "organisations": [],
+   "places": [
+    "YE"
+   ],
+   "reports": 1,
+   "severity": 2,
+   "source": "splash247",
+   "status": "ACTIVE",
+   "url": "https://splash247.com/somali-pirates-abandon-hijacked-boxship-off-yemen/"
+  },
+  {
+   "direction": 1,
    "event_type": "PORT_CONGESTION",
    "first_reported": "2026-11-28T05:57:00Z",
    "group": "maritime_disruption",
@@ -515,7 +531,7 @@
    "url": "https://splash247.com/hormuz-attacks-spread-deeper-into-the-gulf/"
   }
  ],
- "events_in_window": 32,
+ "events_in_window": 33,
  "experimental": true,
  "issuance_date": "2026-09-16",
  "model": {
@@ -526,30 +542,30 @@
   "window_days": 30
  },
  "news_adjusted": {
-  "articles_in_window": 862,
-  "as_of": "2026-11-29T16:13:45Z",
+  "articles_in_window": 891,
+  "as_of": "2026-11-30T20:12:50Z",
   "by_group": [
    {
     "group": "geopolitical_shock",
     "label": "Geopolitical events",
     "shift_points": {
-     "down": 7.2,
-     "flat": 12.6,
-     "up": -19.8
+     "down": 7.4,
+     "flat": 14.8,
+     "up": -22.2
     },
     "usual": 0.1104,
-    "value": 0.5703
+    "value": 0.6026
    },
    {
     "group": "maritime_disruption",
     "label": "Disruption at sea",
     "shift_points": {
-     "down": -2.3,
-     "flat": -25.4,
-     "up": 27.7
+     "down": -1.1,
+     "flat": -25.8,
+     "up": 26.9
     },
     "usual": 0.1084,
-    "value": 0.7445
+    "value": 0.7203
    },
    {
     "group": "airspace_disruption",
@@ -566,9 +582,9 @@
     "group": "air_capacity_shock",
     "label": "Air cargo capacity",
     "shift_points": {
-     "down": 1.3,
-     "flat": 5.9,
-     "up": -7.3
+     "down": 1.0,
+     "flat": 6.7,
+     "up": -7.8
     },
     "usual": -0.0837,
     "value": 0.0
@@ -577,9 +593,9 @@
     "group": "cargo_demand_shock",
     "label": "Cargo demand",
     "shift_points": {
-     "down": -0.1,
-     "flat": -1.0,
-     "up": 1.0
+     "down": -0.0,
+     "flat": -1.1,
+     "up": 1.1
     },
     "usual": 0.0133,
     "value": 0.0
@@ -598,14 +614,14 @@
   ],
   "prediction": "UP",
   "probabilities": {
-   "down": 0.2424519347181093,
-   "flat": 0.15504916252137582,
-   "up": 0.6024989027605149
+   "down": 0.2476445474367864,
+   "flat": 0.17953709347203958,
+   "up": 0.572818359091174
   },
   "shift_points": {
-   "down": -2.1,
-   "flat": -21.3,
-   "up": 23.4
+   "down": -1.6,
+   "flat": -18.9,
+   "up": 20.4
   }
  },
  "official_forecaster": "BL-SEA",
@@ -619,10 +635,10 @@
    "to": "2026-11-05T15:10:10Z"
   },
   "press_splash247": {
-   "articles": 1196,
-   "from": "2026-10-15T08:15:25Z",
-   "retrieved_at": "2026-11-29T16:13:45Z",
-   "to": "2026-11-29T00:17:05Z"
+   "articles": 1190,
+   "from": "2026-10-17T04:50:57Z",
+   "retrieved_at": "2026-11-30T20:12:50Z",
+   "to": "2026-11-30T12:46:49Z"
   }
  },
  "target_period": "2026-09"
