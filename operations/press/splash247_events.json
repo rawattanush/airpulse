@@ -1,22 +1,6 @@
 {
  "articles": [
   {
-   "article_id": "splash247:249164",
-   "mentions": [],
-   "published_utc": "2026-10-17T04:50:57Z",
-   "source_id": "splash247",
-   "text_hash": "2c335e0e215c860d10235fa3e0c3f92d1d6c5ed657938f9d20ec6ecbb5d217de",
-   "url": "https://splash247.com/us-commits-17m-to-digitise-colombo-port-operations/"
-  },
-  {
-   "article_id": "splash247:249166",
-   "mentions": [],
-   "published_utc": "2026-10-17T04:55:10Z",
-   "source_id": "splash247",
-   "text_hash": "9fe36d3aa278e18d0266b939161b5fa8a8079c88e982b10b7afdccba3f1acca2",
-   "url": "https://splash247.com/montreal-ends-dockworker-contract-dispute-with-five-year-agreement/"
-  },
-  {
    "article_id": "splash247:249169",
    "mentions": [],
    "published_utc": "2026-10-18T08:28:49Z",
@@ -10930,19 +10914,371 @@
    "url": "https://splash247.com/seamec-awards-fresh-subsea-work-to-adsun/"
   },
   {
+   "article_id": "splash247:252566",
+   "mentions": [],
+   "published_utc": "2026-11-30T21:03:00Z",
+   "source_id": "splash247",
+   "text_hash": "79ae471aabe231790fa4065d168cbae36bca17cf6490a7c87ea75316876d5e87",
+   "url": "https://splash247.com/port-adelaide-brings-refurbished-berth-back-into-service/"
+  },
+  {
+   "article_id": "splash247:252569",
+   "mentions": [],
+   "published_utc": "2026-11-30T21:24:09Z",
+   "source_id": "splash247",
+   "text_hash": "4bd026310891dffbc7f383efdfdb214ecc191a850cdc2b61f8fe667081504063",
+   "url": "https://splash247.com/la-spezias-long-awaited-terminal-expansion-gets-underway/"
+  },
+  {
+   "article_id": "splash247:252530",
+   "mentions": [],
+   "published_utc": "2026-11-30T21:35:00Z",
+   "source_id": "splash247",
+   "text_hash": "9aa409bc02c4686351f9a0082bda928beafc72f499ec8a29c70304868942bbd0",
+   "url": "https://splash247.com/the-yearly-average-is-hiding-your-berth-plan/"
+  },
+  {
+   "article_id": "splash247:252563",
+   "mentions": [],
+   "published_utc": "2026-11-30T22:03:25Z",
+   "source_id": "splash247",
+   "text_hash": "4d45249ed7a95d1deaf7801b37d2b421c087895412b644be5584e4f8e327df5c",
+   "url": "https://splash247.com/port-saint-johns-bell-estabrooks-on-making-the-most-of-a-billion-dollar-transformation/"
+  },
+  {
+   "article_id": "splash247:252605",
+   "mentions": [],
+   "published_utc": "2026-12-01T01:08:22Z",
+   "source_id": "splash247",
+   "text_hash": "8eff0d1b21c779a4932815fb485d755c8e6bc2936237515d6015b555c6f2e0c5",
+   "url": "https://splash247.com/techouse-swoops-for-ballast-water-treatment-specialist-optimarin/"
+  },
+  {
+   "article_id": "splash247:252591",
+   "mentions": [],
+   "published_utc": "2026-12-01T01:39:00Z",
+   "source_id": "splash247",
+   "text_hash": "d1f83f7f7f829c763e46426d54e2d1cfe2c4aabd03a6ef08cb74b7e2166b4b5e",
+   "url": "https://splash247.com/relyon-to-acquire-maersk-training/"
+  },
+  {
+   "article_id": "splash247:252636",
+   "mentions": [],
+   "published_utc": "2026-12-01T01:45:00Z",
+   "source_id": "splash247",
+   "text_hash": "10f76f0389e4fe2bcd6eced3863adaab0d87cf302978c46cc99212c07a4a4e9f",
+   "url": "https://splash247.com/lr-and-iema-team-up-on-maritime-electrification-training/"
+  },
+  {
+   "article_id": "splash247:252596",
+   "mentions": [],
+   "published_utc": "2026-12-01T01:48:33Z",
+   "source_id": "splash247",
+   "text_hash": "26d4b6607fffba53892ca8dd605771ef60b197a39d3fb133335041f8739da824",
+   "url": "https://splash247.com/the-human-side-of-crew-travel/"
+  },
+  {
+   "article_id": "splash247:252629",
+   "mentions": [],
+   "published_utc": "2026-12-01T01:49:00Z",
+   "source_id": "splash247",
+   "text_hash": "89155e7065af19a07ce5fb58f8105b68afb407f82934da74c30b9bc528ed7db3",
+   "url": "https://splash247.com/italian-court-rearrests-abandoned-cargo-ship-over-unpaid-crew-wages/"
+  },
+  {
+   "article_id": "splash247:252623",
+   "mentions": [],
+   "published_utc": "2026-12-01T01:50:00Z",
+   "source_id": "splash247",
+   "text_hash": "5bbd826cc573b65744c7d992297d1e9342bbc06f61371b88ffc5d3e83f0e0702",
+   "url": "https://splash247.com/rina-suspends-brazilian-crewing-cooperatives-labour-certification/"
+  },
+  {
+   "article_id": "splash247:252599",
+   "mentions": [],
+   "published_utc": "2026-12-01T01:58:27Z",
+   "source_id": "splash247",
+   "text_hash": "06095825144454b7f4b2c5699fea917aea1c0f1c75299a5a6201a1947aaa0115",
+   "url": "https://splash247.com/why-ai-in-shipping-will-fail-without-governance/"
+  },
+  {
+   "article_id": "splash247:252608",
+   "mentions": [],
+   "published_utc": "2026-12-01T02:00:53Z",
+   "source_id": "splash247",
+   "text_hash": "69cc5fa5c543902925cad7543cfab90a62bbedd4005652d0277d947f2c6a0ed3",
+   "url": "https://splash247.com/accurate-brings-autonomous-navigation-technology-to-crewed-vessels/"
+  },
+  {
+   "article_id": "splash247:252615",
+   "mentions": [],
+   "published_utc": "2026-12-01T02:06:37Z",
+   "source_id": "splash247",
+   "text_hash": "0b9607a43b7b98f1b138baa210584d0938db4bc8d014972a45abde42e2993600",
+   "url": "https://splash247.com/soya-group-takes-stake-in-maritime-decarbonisation-platform-bettersea/"
+  },
+  {
+   "article_id": "splash247:252580",
+   "mentions": [],
+   "published_utc": "2026-12-01T02:10:00Z",
+   "source_id": "splash247",
+   "text_hash": "4760d6ef8880f0aee1862a91a39c236194e70f2f16d518f56be0f3803e412aac",
+   "url": "https://splash247.com/capability-gets-you-shortlisted-but-its-tco-that-wins-the-charter/"
+  },
+  {
+   "article_id": "splash247:252588",
+   "mentions": [],
+   "published_utc": "2026-12-01T02:20:00Z",
+   "source_id": "splash247",
+   "text_hash": "8254b3c7a22ee1cf9e37a8d14c3738bd0b7f1e6b3314cfd900565c784cd7b1a0",
+   "url": "https://splash247.com/isle-of-man-delays-decision-on-orsted-offshore-wind-project/"
+  },
+  {
+   "article_id": "splash247:252584",
+   "mentions": [],
+   "published_utc": "2026-12-01T02:30:00Z",
+   "source_id": "splash247",
+   "text_hash": "6e40b0276d0e67d0d77239ae64614c588e2bed85ce75a783058d3664ec483b99",
+   "url": "https://splash247.com/prima-rules-out-jadestone-takeover-amid-escalating-boardroom-dispute/"
+  },
+  {
+   "article_id": "splash247:252571",
+   "mentions": [],
+   "published_utc": "2026-12-01T02:40:00Z",
+   "source_id": "splash247",
+   "text_hash": "5caca91542583c4bbe0fc6c2d62133ad65f47558b77404156ba085eb8780d797",
+   "url": "https://splash247.com/argentina-gives-go-ahead-to-worlds-largest-flng-project/"
+  },
+  {
+   "article_id": "splash247:252577",
+   "mentions": [],
+   "published_utc": "2026-12-01T03:00:58Z",
+   "source_id": "splash247",
+   "text_hash": "369fc8c3a62bd94b8a83f3af72a87e9731197e3af5bf214c1ce1641b761a88f3",
+   "url": "https://splash247.com/fuel-availability-is-winning-the-fuel-debate/"
+  },
+  {
+   "article_id": "splash247:252624",
+   "mentions": [],
+   "published_utc": "2026-12-01T05:30:00Z",
+   "source_id": "splash247",
+   "text_hash": "d9a5188d5ad7ede76683af9bf483ec71c5ec6306a89253e77fb3cc8c2273e077",
+   "url": "https://splash247.com/kumiai-navigation-returns-to-kawasaki-for-another-vlgc/"
+  },
+  {
+   "article_id": "splash247:252611",
+   "mentions": [],
+   "published_utc": "2026-12-01T06:00:18Z",
+   "source_id": "splash247",
+   "text_hash": "7bba1de390b0e7ff5a527d72415ec68f2ca65383b6f829ff5be770c6924198a7",
+   "url": "https://splash247.com/china-merchants-lines-up-seven-newcastlemax-newbuilds/"
+  },
+  {
+   "article_id": "splash247:252604",
+   "mentions": [],
+   "published_utc": "2026-12-01T07:09:06Z",
+   "source_id": "splash247",
+   "text_hash": "662988362e0347b4c8bab60ab99e45570722010f7a0a07720cfc5d533590a08e",
+   "url": "https://splash247.com/philip-eriksson-takes-charge-at-stena-bulk/"
+  },
+  {
+   "article_id": "splash247:252590",
+   "mentions": [],
+   "published_utc": "2026-12-01T07:30:10Z",
+   "source_id": "splash247",
+   "text_hash": "bc42aef6d94c6025e32ef98fa3c252a9c07b636ab489810b8e07c6ea8b7feb42",
+   "url": "https://splash247.com/indias-coal-restocking-drive-offers-fresh-impetus-for-panamaxes/"
+  },
+  {
+   "article_id": "splash247:252536",
+   "mentions": [],
+   "published_utc": "2026-12-01T07:45:00Z",
+   "source_id": "splash247",
+   "text_hash": "e87cd1aa0f60624fd2c0e9865267f231975b8f1c0e1d18eef181cd6fa6367afa",
+   "url": "https://splash247.com/geneva-dry-star-bulks-milena-pappas-on-dry-bulks-saving-grace/"
+  },
+  {
    "article_id": "splash247:252560",
    "mentions": [],
-   "published_utc": "2026-11-30T12:46:49Z",
+   "published_utc": "2026-12-01T08:00:49Z",
    "source_id": "splash247",
    "text_hash": "960dcad8ce82d535b15265074a81469753f8c679c063f4886cb06564e1ba75d2",
    "url": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/"
+  },
+  {
+   "article_id": "splash247:252585",
+   "mentions": [],
+   "published_utc": "2026-12-01T08:22:15Z",
+   "source_id": "splash247",
+   "text_hash": "4edbd3c23d1a87cb708c1e7da7bbf4c875281d3f68793c80462070e920561200",
+   "url": "https://splash247.com/imo-kicks-net-zero-framework-decision-into-2027/"
+  },
+  {
+   "article_id": "splash247:252628",
+   "mentions": [],
+   "published_utc": "2026-12-01T09:35:00Z",
+   "source_id": "splash247",
+   "text_hash": "bc156251ffa08f7654c1bf09ccb1916b6c1794e8433040ef13f459eb5f940a15",
+   "url": "https://splash247.com/wisdom-marine-heads-back-to-tsuneishi-for-84m-bulker-double/"
+  },
+  {
+   "article_id": "splash247:252650",
+   "mentions": [],
+   "published_utc": "2026-12-01T09:43:02Z",
+   "source_id": "splash247",
+   "text_hash": "5c950a6b9857c2144432d01f07b2a828f8717dbc2ff936cc9f1f2897a5004086",
+   "url": "https://splash247.com/korean-tech-firm-zeroes-in-on-boxship-anchorage-delays/"
+  },
+  {
+   "article_id": "splash247:252641",
+   "mentions": [],
+   "published_utc": "2026-12-01T09:57:00Z",
+   "source_id": "splash247",
+   "text_hash": "2cd97fbfc459c8b279d535783d957f6eb26524938a7253860517ec4b8febc84d",
+   "url": "https://splash247.com/botix-unveils-4d-radar-to-improve-small-target-detection-at-sea/"
+  },
+  {
+   "article_id": "splash247:252598",
+   "mentions": [],
+   "published_utc": "2026-12-01T10:00:00Z",
+   "source_id": "splash247",
+   "text_hash": "b34dbdc6f928f488ad1e0a12c57d175b25baec240fa959205131c137cc8d70c7",
+   "url": "https://splash247.com/germanys-offshore-carbon-storage-legislation-faces-legal-challenge/"
+  },
+  {
+   "article_id": "splash247:252631",
+   "mentions": [],
+   "published_utc": "2026-12-01T10:00:00Z",
+   "source_id": "splash247",
+   "text_hash": "1a8269d8a0e4f153c9051d187fddfa06d7dbdac5de1394cfac939bd2d0b28075",
+   "url": "https://splash247.com/nordic-american-tankers-sells-suezmax-and-moves-on-leased-quartet/"
+  },
+  {
+   "article_id": "splash247:252652",
+   "mentions": [],
+   "published_utc": "2026-12-01T10:01:32Z",
+   "source_id": "splash247",
+   "text_hash": "1043926c2cecdc20c09857137c702ecfe5a9fee4c2b67cea648d3aeb3302e21e",
+   "url": "https://splash247.com/philippines-suspends-shipmaster-and-crew-following-fatal-ballast-tank-incident/"
+  },
+  {
+   "article_id": "splash247:252655",
+   "mentions": [],
+   "published_utc": "2026-12-01T10:11:43Z",
+   "source_id": "splash247",
+   "text_hash": "911e1af5d1315440cd5a542f32c076b6de3cb429ecf3144e23815b9def5d5bec",
+   "url": "https://splash247.com/shrinking-caspian-forces-russia-to-rethink-port-infrastructure/"
+  },
+  {
+   "article_id": "splash247:252658",
+   "mentions": [],
+   "published_utc": "2026-12-01T10:16:21Z",
+   "source_id": "splash247",
+   "text_hash": "59026c14064f7c35b7e32ac3bdf1fefbe8d6543635d825dabcaee7e0b0744fc8",
+   "url": "https://splash247.com/psa-and-mol-launch-joint-venture-car-terminal-in-singapore/"
+  },
+  {
+   "article_id": "splash247:252638",
+   "mentions": [],
+   "published_utc": "2026-12-01T10:30:00Z",
+   "source_id": "splash247",
+   "text_hash": "020f4065e2a1333614fd857bb979d86d56e0a222f52b28804365e8326fa4a0c8",
+   "url": "https://splash247.com/ningbo-ocean-firms-up-62m-feeder-double-at-wuchang/"
+  },
+  {
+   "article_id": "splash247:252603",
+   "mentions": [],
+   "published_utc": "2026-12-01T11:00:00Z",
+   "source_id": "splash247",
+   "text_hash": "48188b80dae594a8ab25f31c3e50e5ce485c6987e585a0606c6f97fd966672f5",
+   "url": "https://splash247.com/rwe-and-totalenergies-combine-german-offshore-wind-projects-into-5gw-hub/"
+  },
+  {
+   "article_id": "splash247:252643",
+   "mentions": [],
+   "published_utc": "2026-12-01T11:00:00Z",
+   "source_id": "splash247",
+   "text_hash": "81aedb632832ee5cb0de50eaf241f762d3259a3c8214d8ef1d756f0cb16de566",
+   "url": "https://splash247.com/precious-shipping-continues-fleet-overhaul-with-7-8m-bulker-sale/"
+  },
+  {
+   "article_id": "splash247:252618",
+   "mentions": [],
+   "published_utc": "2026-12-01T11:16:00Z",
+   "source_id": "splash247",
+   "text_hash": "9f21fcb61298ae7f28e4cec6b07d3e9d1c5c36ec0ba9c20a4f12c445326cb48a",
+   "url": "https://splash247.com/bluecore-advances-floating-nuclear-power-plant-testing-plans/"
+  },
+  {
+   "article_id": "splash247:252647",
+   "mentions": [],
+   "published_utc": "2026-12-01T11:30:00Z",
+   "source_id": "splash247",
+   "text_hash": "136693ad20e8f94110664fcdeccc53ef37d1a86cd6de985963f8c484ad5feb73",
+   "url": "https://splash247.com/evalend-heads-to-hengli-for-160m-newcastlemax-double/"
+  },
+  {
+   "article_id": "splash247:252614",
+   "mentions": [],
+   "published_utc": "2026-12-01T12:00:00Z",
+   "source_id": "splash247",
+   "text_hash": "4bbeea8128fc3545e26aeb8941ad489e50a411fbfdc3d6ee4ab75122a14ff3be",
+   "url": "https://splash247.com/woodside-and-chevron-wrap-up-major-australian-offshore-asset-deal/"
+  },
+  {
+   "article_id": "splash247:252661",
+   "mentions": [],
+   "published_utc": "2026-12-01T16:43:22Z",
+   "source_id": "splash247",
+   "text_hash": "7225e2eabd718082abe99700420498fe5b928b946db54de292198572119b2363",
+   "url": "https://splash247.com/helm-tackles-onboard-admin-burden-with-agentic-ai/"
+  },
+  {
+   "article_id": "splash247:252664",
+   "mentions": [],
+   "published_utc": "2026-12-01T16:50:16Z",
+   "source_id": "splash247",
+   "text_hash": "f74b273af740d2de507aa6b4ee3ad9174b865ae52138cc398dcb6fcc17c3f3e9",
+   "url": "https://splash247.com/transocean-completes-landmark-5-8bn-valaris-deal/"
+  },
+  {
+   "article_id": "splash247:252666",
+   "mentions": [],
+   "published_utc": "2026-12-01T16:58:25Z",
+   "source_id": "splash247",
+   "text_hash": "1458b0f466a9963460830280c086850020dd893b0318759ebc185bb75a2a68f5",
+   "url": "https://splash247.com/pyxis-buys-out-bosss-kamsarmax-stake-in-6-7m-deal/"
+  },
+  {
+   "article_id": "splash247:252669",
+   "mentions": [],
+   "published_utc": "2026-12-01T17:02:31Z",
+   "source_id": "splash247",
+   "text_hash": "1952906875d7eca3d7f25927ea977d1c4d5c3c998083025170d0d32ce902460a",
+   "url": "https://splash247.com/rotterdam-port-investigates-cyber-breach/"
+  },
+  {
+   "article_id": "splash247:252671",
+   "mentions": [],
+   "published_utc": "2026-12-01T17:08:57Z",
+   "source_id": "splash247",
+   "text_hash": "b32eec32db86801fae2649c425a3f8f9c44aad8179e8aca17aafdc0c5d626da1",
+   "url": "https://splash247.com/norwegian-ammonia-bunkering-network-takes-shape-with-triple-order/"
+  },
+  {
+   "article_id": "splash247:252674",
+   "mentions": [],
+   "published_utc": "2026-12-01T17:13:52Z",
+   "source_id": "splash247",
+   "text_hash": "cc870a9e0182c040954ef6f89a54187b4fae926a93c3a493eb754000fe54e5ba",
+   "url": "https://splash247.com/cmp-brings-new-copenhagen-box-terminal-online/"
   }
  ],
- "from": "2026-10-17T04:50:57Z",
- "retrieved_at": "2026-11-30T20:12:50Z",
+ "from": "2026-10-18T08:28:49Z",
+ "retrieved_at": "2026-12-02T04:21:26Z",
  "schema": "PRESS-1",
- "sha256": "a83f4ca88d82e775a229e41a07915434395e314cde9437cbfce78cfe0e3be46a",
+ "sha256": "8cbfb918c81c3741050ceeb21f041e54f52359f1356afb1f18c9ea60f82c3918",
  "source": "press_splash247",
- "to": "2026-11-30T12:46:49Z",
+ "to": "2026-12-01T17:13:52Z",
  "window_days": 45
 }
