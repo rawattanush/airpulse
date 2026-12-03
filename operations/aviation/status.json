@@ -1,17 +1,17 @@
 {
  "feeds": {
   "hkia": {
-   "age_hours": 12.3675,
-   "attempts": 265,
-   "days_archived": 146,
+   "age_hours": 16.995277777777776,
+   "attempts": 268,
+   "days_archived": 147,
    "failures_since_last_success": 0,
-   "last_attempt": "2026-12-02T04:21:58Z",
+   "last_attempt": "2026-12-03T08:59:38Z",
    "last_failure_reason": null,
    "last_result": "NEW",
-   "last_success": "2026-12-02T04:21:58Z",
+   "last_success": "2026-12-03T08:59:38Z",
    "mode": "RECENT",
-   "newest_observation": "2026-12-01T23:59:59+08:00",
-   "scheduled_runs": 168,
+   "newest_observation": "2026-12-02T23:59:59+08:00",
+   "scheduled_runs": 171,
    "triggers": [
     "manual",
     "manual-dispatch",
@@ -19,7 +19,7 @@
    ]
   },
   "positions": {
-   "age_hours": 1379.7883333333334,
+   "age_hours": 1408.4161111111111,
    "attempts": 2,
    "days_archived": null,
    "failures_since_last_success": 0,
@@ -35,7 +35,7 @@
    ]
   }
  },
- "generated": "2026-12-02T04:22:02Z",
+ "generated": "2026-12-03T08:59:42Z",
  "log_intact": true,
  "quality": {
   "checked": {
@@ -43,8 +43,8 @@
     "switched_off": true
    },
    "hkia": {
-    "days": 146,
-    "records": 163050
+    "days": 147,
+    "records": 164190
    },
    "usdot": {
     "files": 1
@@ -54,7 +54,7 @@
   "warnings": {
    "hkia": [
     "same_origin_and_destination: 26 records",
-    "unknown_airport: 68528 records"
+    "unknown_airport: 69006 records"
    ]
   }
  }
