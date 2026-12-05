@@ -498,38 +498,21 @@
   {
    "direction": 1,
    "event_type": "SANCTIONS",
-   "first_reported": "2026-11-05T08:00:04Z",
+   "first_reported": "2026-11-06T05:00:36Z",
    "group": "geopolitical_shock",
    "last_reported": "2026-11-06T05:00:36Z",
    "organisations": [],
    "places": [
-    "IR",
     "US"
-   ],
-   "reports": 2,
-   "severity": 2,
-   "source": "splash247",
-   "status": "ACTIVE",
-   "url": "https://splash247.com/us-sanctions-indian-couple-behind-fake-flag-empire-serving-irans-shadow-fleet/"
-  },
-  {
-   "direction": 1,
-   "event_type": "TRADE_DISRUPTION",
-   "first_reported": "2026-11-05T01:01:00Z",
-   "group": "trade_disruption",
-   "last_reported": "2026-11-05T01:01:00Z",
-   "organisations": [],
-   "places": [
-    "FR"
    ],
    "reports": 1,
    "severity": 2,
    "source": "splash247",
    "status": "ACTIVE",
-   "url": "https://splash247.com/french-ports-face-fresh-disruption-as-dockers-and-tug-crews-stage-back-to-back-strikes/"
+   "url": "https://splash247.com/us-sanctions-five-cuban-tankers-in-fresh-crackdown-on-oil-shipping-networks/"
   }
  ],
- "events_in_window": 33,
+ "events_in_window": 32,
  "experimental": true,
  "issuance_date": "2026-09-16",
  "model": {
@@ -540,30 +523,30 @@
   "window_days": 30
  },
  "news_adjusted": {
-  "articles_in_window": 905,
-  "as_of": "2026-12-04T15:53:58Z",
+  "articles_in_window": 865,
+  "as_of": "2026-12-05T16:21:08Z",
   "by_group": [
    {
     "group": "geopolitical_shock",
     "label": "Geopolitical events",
     "shift_points": {
-     "down": 6.1,
-     "flat": 20.8,
-     "up": -26.9
+     "down": 6.3,
+     "flat": 22.1,
+     "up": -28.4
     },
     "usual": 0.1104,
-    "value": 0.6199
+    "value": 0.6486
    },
    {
     "group": "maritime_disruption",
     "label": "Disruption at sea",
     "shift_points": {
-     "down": 0.6,
-     "flat": -19.9,
-     "up": 19.3
+     "down": 1.1,
+     "flat": -21.5,
+     "up": 20.3
     },
     "usual": 0.1084,
-    "value": 0.5448
+    "value": 0.5699
    },
    {
     "group": "airspace_disruption",
@@ -580,9 +563,9 @@
     "group": "air_capacity_shock",
     "label": "Air cargo capacity",
     "shift_points": {
-     "down": 0.0,
-     "flat": 8.8,
-     "up": -8.9
+     "down": -0.1,
+     "flat": 9.1,
+     "up": -9.0
     },
     "usual": -0.0837,
     "value": 0.0
@@ -591,8 +574,8 @@
     "group": "cargo_demand_shock",
     "label": "Cargo demand",
     "shift_points": {
-     "down": 0.1,
-     "flat": -1.3,
+     "down": 0.2,
+     "flat": -1.4,
      "up": 1.2
     },
     "usual": 0.0133,
@@ -612,14 +595,14 @@
   ],
   "prediction": "UP",
   "probabilities": {
-   "down": 0.2610741770737674,
-   "flat": 0.2535298242908999,
-   "up": 0.4853959986353326
+   "down": 0.2594253745690167,
+   "flat": 0.2639460109287456,
+   "up": 0.47662861450223776
   },
   "shift_points": {
-   "down": -0.2,
-   "flat": -11.5,
-   "up": 11.7
+   "down": -0.4,
+   "flat": -10.4,
+   "up": 10.8
   }
  },
  "official_forecaster": "BL-SEA",
@@ -633,10 +616,10 @@
    "to": "2026-11-05T15:10:10Z"
   },
   "press_splash247": {
-   "articles": 1288,
-   "from": "2026-10-20T08:00:01Z",
-   "retrieved_at": "2026-12-04T15:53:58Z",
-   "to": "2026-12-04T09:25:55Z"
+   "articles": 1255,
+   "from": "2026-10-21T08:27:34Z",
+   "retrieved_at": "2026-12-05T16:21:08Z",
+   "to": "2026-12-05T11:18:32Z"
   }
  },
  "target_period": "2026-09"
