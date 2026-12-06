@@ -10,6 +10,20 @@
  "events": [
   {
    "direction": 1,
+   "event_type": "TRADE_DISRUPTION",
+   "first_reported": "2026-12-05T18:34:13Z",
+   "group": "trade_disruption",
+   "last_reported": "2026-12-05T18:34:13Z",
+   "organisations": [],
+   "places": [],
+   "reports": 1,
+   "severity": 2,
+   "source": "splash247",
+   "status": "ACTIVE",
+   "url": "https://splash247.com/greek-seafarers-call-nationwide-pre-christmas-strike/"
+  },
+  {
+   "direction": 1,
    "event_type": "TRADE_SURGE",
    "first_reported": "2026-12-04T05:30:07Z",
    "group": "trade_flow",
@@ -446,73 +460,9 @@
    "source": "splash247",
    "status": "ENDED",
    "url": "https://splash247.com/chiles-busiest-container-port-reopens-after-haulage-deal/"
-  },
-  {
-   "direction": 1,
-   "event_type": "PORT_CONGESTION",
-   "first_reported": "2026-11-06T09:20:48Z",
-   "group": "maritime_disruption",
-   "last_reported": "2026-11-06T09:20:48Z",
-   "organisations": [],
-   "places": [],
-   "reports": 1,
-   "severity": 2,
-   "source": "splash247",
-   "status": "POTENTIAL",
-   "url": "https://splash247.com/apm-terminals-warns-port-expansion-risks-shifting-congestion-inland/"
-  },
-  {
-   "direction": 1,
-   "event_type": "SANCTIONS",
-   "first_reported": "2026-11-06T08:15:00Z",
-   "group": "geopolitical_shock",
-   "last_reported": "2026-11-06T08:15:00Z",
-   "organisations": [],
-   "places": [
-    "IR",
-    "STRAIT_OF_HORMUZ"
-   ],
-   "reports": 1,
-   "severity": 2,
-   "source": "splash247",
-   "status": "ACTIVE",
-   "url": "https://splash247.com/seafarer-missing-in-gulf-tanker-strike-as-iran-redraws-hormuz-blacklist/"
-  },
-  {
-   "direction": 1,
-   "event_type": "TRADE_DISRUPTION",
-   "first_reported": "2026-11-06T08:15:00Z",
-   "group": "trade_disruption",
-   "last_reported": "2026-11-06T08:15:00Z",
-   "organisations": [],
-   "places": [
-    "IR",
-    "STRAIT_OF_HORMUZ"
-   ],
-   "reports": 1,
-   "severity": 2,
-   "source": "splash247",
-   "status": "ACTIVE",
-   "url": "https://splash247.com/seafarer-missing-in-gulf-tanker-strike-as-iran-redraws-hormuz-blacklist/"
-  },
-  {
-   "direction": 1,
-   "event_type": "SANCTIONS",
-   "first_reported": "2026-11-06T05:00:36Z",
-   "group": "geopolitical_shock",
-   "last_reported": "2026-11-06T05:00:36Z",
-   "organisations": [],
-   "places": [
-    "US"
-   ],
-   "reports": 1,
-   "severity": 2,
-   "source": "splash247",
-   "status": "ACTIVE",
-   "url": "https://splash247.com/us-sanctions-five-cuban-tankers-in-fresh-crackdown-on-oil-shipping-networks/"
   }
  ],
- "events_in_window": 32,
+ "events_in_window": 29,
  "experimental": true,
  "issuance_date": "2026-09-16",
  "model": {
@@ -523,30 +473,30 @@
   "window_days": 30
  },
  "news_adjusted": {
-  "articles_in_window": 865,
-  "as_of": "2026-12-05T16:21:08Z",
+  "articles_in_window": 834,
+  "as_of": "2026-12-06T16:21:31Z",
   "by_group": [
    {
     "group": "geopolitical_shock",
     "label": "Geopolitical events",
     "shift_points": {
      "down": 6.3,
-     "flat": 22.1,
-     "up": -28.4
+     "flat": 16.3,
+     "up": -22.6
     },
     "usual": 0.1104,
-    "value": 0.6486
+    "value": 0.5639
    },
    {
     "group": "maritime_disruption",
     "label": "Disruption at sea",
     "shift_points": {
-     "down": 1.1,
-     "flat": -21.5,
-     "up": 20.3
+     "down": -0.8,
+     "flat": -19.7,
+     "up": 20.5
     },
     "usual": 0.1084,
-    "value": 0.5699
+    "value": 0.5707
    },
    {
     "group": "airspace_disruption",
@@ -563,9 +513,9 @@
     "group": "air_capacity_shock",
     "label": "Air cargo capacity",
     "shift_points": {
-     "down": -0.1,
-     "flat": 9.1,
-     "up": -9.0
+     "down": 0.7,
+     "flat": 7.5,
+     "up": -8.2
     },
     "usual": -0.0837,
     "value": 0.0
@@ -574,9 +524,9 @@
     "group": "cargo_demand_shock",
     "label": "Cargo demand",
     "shift_points": {
-     "down": 0.2,
-     "flat": -1.4,
-     "up": 1.2
+     "down": 0.0,
+     "flat": -1.2,
+     "up": 1.1
     },
     "usual": 0.0133,
     "value": 0.0
@@ -595,14 +545,14 @@
   ],
   "prediction": "UP",
   "probabilities": {
-   "down": 0.2594253745690167,
-   "flat": 0.2639460109287456,
-   "up": 0.47662861450223776
+   "down": 0.2585926585308657,
+   "flat": 0.20662035247120522,
+   "up": 0.5347869889979291
   },
   "shift_points": {
-   "down": -0.4,
-   "flat": -10.4,
-   "up": 10.8
+   "down": -0.5,
+   "flat": -16.2,
+   "up": 16.6
   }
  },
  "official_forecaster": "BL-SEA",
@@ -616,10 +566,10 @@
    "to": "2026-11-05T15:10:10Z"
   },
   "press_splash247": {
-   "articles": 1255,
-   "from": "2026-10-21T08:27:34Z",
-   "retrieved_at": "2026-12-05T16:21:08Z",
-   "to": "2026-12-05T11:18:32Z"
+   "articles": 1233,
+   "from": "2026-10-22T09:30:00Z",
+   "retrieved_at": "2026-12-06T16:21:31Z",
+   "to": "2026-12-06T12:44:47Z"
   }
  },
  "target_period": "2026-09"
