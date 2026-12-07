@@ -1,19 +1,19 @@
-# AirPulse operations report (daily)
+# AirPulse operations report (weekly)
 
-Generated 2026-12-07T20:46:07Z from the run records, the ledgers and the clock. Do not edit: the next run overwrites it.
+Generated 2026-12-07T22:02:28Z from the run records, the ledgers and the clock. Do not edit: the next run overwrites it.
 
 ## Pipeline runs
 
-- Runs on record: 72; started by a scheduler: 69; started by hand: 3.
-- Last run: 2026-12-07T20:42:52Z, started by schedule, exit 2, gate passed.
-- Source fetches on record: 330 by a scheduler, 112 by hand.
+- Runs on record: 73; started by a scheduler: 70; started by hand: 3.
+- Last run: 2026-12-07T21:58:59Z, started by schedule, exit 2, gate passed.
+- Source fetches on record: 336 by a scheduler, 112 by hand.
 
 ## Sources
 
 | Source | Status | Last success | Newest data | Stale after | Note |
 |---|---|---|---|---|---|
-| US Gulf Coast jet fuel (EIA) | HEALTHY | 2026-12-03T08:57:33Z | 2026-12-01 | 14 days |  |
-| Brent crude (EIA) | HEALTHY | 2026-12-03T08:57:33Z | 2026-12-01 | 14 days |  |
+| US Gulf Coast jet fuel (EIA) | HEALTHY | 2026-12-07T22:00:18Z | 2026-12-01 | 14 days |  |
+| Brent crude (EIA) | HEALTHY | 2026-12-07T22:00:19Z | 2026-12-01 | 14 days |  |
 | Asia → US air freight price index, every release (BLS IC1312) | FAILED | 2026-10-07T06:11:31Z | 2026-09-16 | 28.5 days | HTTP 403 from https://www.bls.gov/bls/news-release/ximpim.htm; last success 62 days ago |
 | Europe → US air freight price index, every release (BLS IC1311) | FAILED | 2026-10-07T06:11:32Z | 2026-09-16 | 28.5 days | HTTP 403 from https://www.bls.gov/bls/news-release/ximpim.htm; last success 62 days ago |
 | All inbound US air freight price index, every release (BLS IC131) | FAILED | 2026-10-07T06:11:32Z | 2026-09-16 | 28.5 days | HTTP 403 from https://www.bls.gov/bls/news-release/ximpim.htm; last success 62 days ago |
@@ -26,9 +26,9 @@ Generated 2026-12-07T20:46:07Z from the run records, the ledgers and the clock. 
 | Splash247 headlines | DISABLED | - | - | 3 days |  |
 | Air Cargo Week: reported events | FAILED | 2026-11-05T15:26:01Z | 2026-11-05T15:10:10Z | 4 days | HTTPError: HTTP Error 403: Forbidden; last success 32 days ago |
 | Splash247: reported events | HEALTHY | 2026-12-07T20:45:20Z | 2026-12-07T20:00:00Z | 4 days |  |
-| Hong Kong International Airport flight information | HEALTHY | 2026-12-07T20:45:48Z | 2026-12-06 | 3 days |  |
+| Hong Kong International Airport flight information | HEALTHY | 2026-12-07T22:02:06Z | 2026-12-06 | 3 days |  |
 | European airports, daily movements (EUROCONTROL) | DISABLED | - | - | 14 days |  |
-| US international nonstop departures (US DOT) | HEALTHY | 2026-12-07T20:45:41Z | 2026-06 | 14 days |  |
+| US international nonstop departures (US DOT) | HEALTHY | 2026-12-07T22:01:58Z | 2026-06 | 14 days |  |
 | Aircraft positions near airports (adsb.lol) | DISABLED | - | - | 3 days |  |
 | Tracked flight lists 2019 to 2022 (Zenodo record 7923702) | DISABLED | - | - | - |  |
 | Live flight-tracking interface (research network) | DISABLED | - | - | - |  |
