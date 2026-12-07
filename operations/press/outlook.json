@@ -473,30 +473,30 @@
   "window_days": 30
  },
  "news_adjusted": {
-  "articles_in_window": 834,
-  "as_of": "2026-12-06T16:21:31Z",
+  "articles_in_window": 873,
+  "as_of": "2026-12-07T20:45:20Z",
   "by_group": [
    {
     "group": "geopolitical_shock",
     "label": "Geopolitical events",
     "shift_points": {
-     "down": 6.3,
-     "flat": 16.3,
-     "up": -22.6
+     "down": 6.0,
+     "flat": 15.4,
+     "up": -21.4
     },
     "usual": 0.1104,
-    "value": 0.5639
+    "value": 0.5388
    },
    {
     "group": "maritime_disruption",
     "label": "Disruption at sea",
     "shift_points": {
-     "down": -0.8,
-     "flat": -19.7,
-     "up": 20.5
+     "down": -1.1,
+     "flat": -18.2,
+     "up": 19.3
     },
     "usual": 0.1084,
-    "value": 0.5707
+    "value": 0.5452
    },
    {
     "group": "airspace_disruption",
@@ -513,9 +513,9 @@
     "group": "air_capacity_shock",
     "label": "Air cargo capacity",
     "shift_points": {
-     "down": 0.7,
-     "flat": 7.5,
-     "up": -8.2
+     "down": 0.8,
+     "flat": 7.3,
+     "up": -8.1
     },
     "usual": -0.0837,
     "value": 0.0
@@ -525,7 +525,7 @@
     "label": "Cargo demand",
     "shift_points": {
      "down": 0.0,
-     "flat": -1.2,
+     "flat": -1.1,
      "up": 1.1
     },
     "usual": 0.0133,
@@ -545,14 +545,14 @@
   ],
   "prediction": "UP",
   "probabilities": {
-   "down": 0.2585926585308657,
-   "flat": 0.20662035247120522,
-   "up": 0.5347869889979291
+   "down": 0.25956703392427,
+   "flat": 0.20000456088077806,
+   "up": 0.5404284051949519
   },
   "shift_points": {
-   "down": -0.5,
-   "flat": -16.2,
-   "up": 16.6
+   "down": -0.4,
+   "flat": -16.8,
+   "up": 17.2
   }
  },
  "official_forecaster": "BL-SEA",
@@ -566,10 +566,10 @@
    "to": "2026-11-05T15:10:10Z"
   },
   "press_splash247": {
-   "articles": 1233,
-   "from": "2026-10-22T09:30:00Z",
-   "retrieved_at": "2026-12-06T16:21:31Z",
-   "to": "2026-12-06T12:44:47Z"
+   "articles": 1239,
+   "from": "2026-10-25T07:58:17Z",
+   "retrieved_at": "2026-12-07T20:45:20Z",
+   "to": "2026-12-07T20:00:00Z"
   }
  },
  "target_period": "2026-09"
