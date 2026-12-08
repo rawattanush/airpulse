@@ -10,6 +10,36 @@
  "events": [
   {
    "direction": 1,
+   "event_type": "EXPORT_RESTRICTION",
+   "first_reported": "2026-12-08T14:00:00Z",
+   "group": "trade_disruption",
+   "last_reported": "2026-12-08T14:00:00Z",
+   "organisations": [],
+   "places": [
+    "US"
+   ],
+   "reports": 1,
+   "severity": 2,
+   "source": "splash247",
+   "status": "ENDED",
+   "url": "https://splash247.com/tesser-atomics-clears-us-export-control-hurdle-for-nuclear-powered-ships/"
+  },
+  {
+   "direction": 1,
+   "event_type": "PORT_CLOSURE",
+   "first_reported": "2026-12-07T22:51:00Z",
+   "group": "maritime_disruption",
+   "last_reported": "2026-12-07T22:51:00Z",
+   "organisations": [],
+   "places": [],
+   "reports": 1,
+   "severity": 2,
+   "source": "splash247",
+   "status": "ENDED",
+   "url": "https://splash247.com/transnet-begins-reopening-terminals-after-cyberattack/"
+  },
+  {
+   "direction": 1,
    "event_type": "TRADE_DISRUPTION",
    "first_reported": "2026-12-05T18:34:13Z",
    "group": "trade_disruption",
@@ -462,7 +492,7 @@
    "url": "https://splash247.com/chiles-busiest-container-port-reopens-after-haulage-deal/"
   }
  ],
- "events_in_window": 29,
+ "events_in_window": 31,
  "experimental": true,
  "issuance_date": "2026-09-16",
  "model": {
@@ -473,30 +503,30 @@
   "window_days": 30
  },
  "news_adjusted": {
-  "articles_in_window": 873,
-  "as_of": "2026-12-07T20:45:20Z",
+  "articles_in_window": 909,
+  "as_of": "2026-12-08T19:30:38Z",
   "by_group": [
    {
     "group": "geopolitical_shock",
     "label": "Geopolitical events",
     "shift_points": {
-     "down": 6.0,
-     "flat": 15.4,
-     "up": -21.4
+     "down": 5.7,
+     "flat": 14.7,
+     "up": -20.4
     },
     "usual": 0.1104,
-    "value": 0.5388
+    "value": 0.5174
    },
    {
     "group": "maritime_disruption",
     "label": "Disruption at sea",
     "shift_points": {
-     "down": -1.1,
-     "flat": -18.2,
-     "up": 19.3
+     "down": -1.4,
+     "flat": -16.9,
+     "up": 18.3
     },
     "usual": 0.1084,
-    "value": 0.5452
+    "value": 0.5237
    },
    {
     "group": "airspace_disruption",
@@ -514,8 +544,8 @@
     "label": "Air cargo capacity",
     "shift_points": {
      "down": 0.8,
-     "flat": 7.3,
-     "up": -8.1
+     "flat": 7.2,
+     "up": -8.0
     },
     "usual": -0.0837,
     "value": 0.0
@@ -545,14 +575,14 @@
   ],
   "prediction": "UP",
   "probabilities": {
-   "down": 0.25956703392427005,
-   "flat": 0.20000456088077803,
-   "up": 0.5404284051949519
+   "down": 0.26033905868293805,
+   "flat": 0.1945256015018549,
+   "up": 0.545135339815207
   },
   "shift_points": {
-   "down": -0.4,
-   "flat": -16.8,
-   "up": 17.2
+   "down": -0.3,
+   "flat": -17.4,
+   "up": 17.7
   }
  },
  "official_forecaster": "BL-SEA",
@@ -566,10 +596,10 @@
    "to": "2026-11-05T15:10:10Z"
   },
   "press_splash247": {
-   "articles": 1239,
+   "articles": 1279,
    "from": "2026-10-25T07:58:17Z",
-   "retrieved_at": "2026-12-07T20:45:20Z",
-   "to": "2026-12-07T20:00:00Z"
+   "retrieved_at": "2026-12-08T19:30:38Z",
+   "to": "2026-12-08T14:00:00Z"
   }
  },
  "target_period": "2026-09"
