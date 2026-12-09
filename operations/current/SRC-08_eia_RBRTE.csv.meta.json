@@ -1,9 +1,9 @@
 {
  "source_id": "SRC-08",
  "url": "https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls",
- "retrieved_at": "2026-12-03T08:57:33Z",
- "sha256": "26fb833825947f5b64744a1d52f641d72b3a8e8b1cf7af72354a2b9b93114995",
+ "retrieved_at": "2026-12-09T22:21:29Z",
+ "sha256": "6efd27291658d04486a0f9fe48548367d3b9619085a0e3d697c2fb63485b1445",
  "http_status": 200,
- "bytes": 155390,
- "note": "operational refresh (OPS-1.0): spreadsheet 248f7d27a77de3e8 kept as operations/raw/eia_brent/20261203T085733Z_248f7d27a77d.xls.gz and written as observation_date,value; previous file 789c3fc7759fba9a"
+ "bytes": 155477,
+ "note": "operational refresh (OPS-1.0): spreadsheet c8a9082a8d1b22aa kept as operations/raw/eia_brent/20261209T222129Z_c8a9082a8d1b.xls.gz and written as observation_date,value; previous file 26fb833825947f5b"
 }
