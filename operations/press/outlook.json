@@ -10,6 +10,20 @@
  "events": [
   {
    "direction": 1,
+   "event_type": "PORT_CONGESTION",
+   "first_reported": "2026-12-10T01:30:04Z",
+   "group": "maritime_disruption",
+   "last_reported": "2026-12-10T01:30:04Z",
+   "organisations": [],
+   "places": [],
+   "reports": 1,
+   "severity": 2,
+   "source": "splash247",
+   "status": "ACTIVE",
+   "url": "https://splash247.com/global-port-congestion-remains-at-near-pandemic-levels/"
+  },
+  {
+   "direction": 1,
    "event_type": "HORMUZ_DISRUPTION",
    "first_reported": "2026-12-09T08:29:45Z",
    "group": "maritime_disruption",
@@ -410,91 +424,9 @@
    "source": "splash247",
    "status": "ACTIVE",
    "url": "https://splash247.com/port-congestion-has-become-a-new-normal-soren-toft/"
-  },
-  {
-   "direction": 1,
-   "event_type": "MILITARY_ATTACK",
-   "first_reported": "2026-11-11T07:02:35Z",
-   "group": "geopolitical_shock",
-   "last_reported": "2026-11-11T07:02:35Z",
-   "organisations": [],
-   "places": [
-    "BALTIC",
-    "RU",
-    "UA"
-   ],
-   "reports": 1,
-   "severity": 3,
-   "source": "splash247",
-   "status": "ACTIVE",
-   "url": "https://splash247.com/ukrainian-drones-strike-major-russian-baltic-export-port/"
-  },
-  {
-   "direction": 1,
-   "event_type": "TRADE_DISRUPTION",
-   "first_reported": "2026-11-11T07:02:35Z",
-   "group": "trade_disruption",
-   "last_reported": "2026-11-11T07:02:35Z",
-   "organisations": [],
-   "places": [
-    "BALTIC",
-    "RU",
-    "UA"
-   ],
-   "reports": 1,
-   "severity": 3,
-   "source": "splash247",
-   "status": "ACTIVE",
-   "url": "https://splash247.com/ukrainian-drones-strike-major-russian-baltic-export-port/"
-  },
-  {
-   "direction": 1,
-   "event_type": "HORMUZ_DISRUPTION",
-   "first_reported": "2026-11-11T06:47:41Z",
-   "group": "maritime_disruption",
-   "last_reported": "2026-11-11T06:47:41Z",
-   "organisations": [],
-   "places": [
-    "STRAIT_OF_HORMUZ"
-   ],
-   "reports": 1,
-   "severity": 3,
-   "source": "splash247",
-   "status": "ACTIVE",
-   "url": "https://splash247.com/hormuz-tanker-attacks-mount/"
-  },
-  {
-   "direction": 1,
-   "event_type": "PORT_CLOSURE",
-   "first_reported": "2026-11-11T00:59:00Z",
-   "group": "maritime_disruption",
-   "last_reported": "2026-11-11T00:59:00Z",
-   "organisations": [],
-   "places": [],
-   "reports": 1,
-   "severity": 2,
-   "source": "splash247",
-   "status": "ACTIVE",
-   "url": "https://splash247.com/kenyan-watchdog-moves-to-close-corruption-loopholes-at-ports/"
-  },
-  {
-   "direction": 1,
-   "event_type": "SANCTIONS",
-   "first_reported": "2026-11-10T06:30:59Z",
-   "group": "geopolitical_shock",
-   "last_reported": "2026-11-10T06:30:59Z",
-   "organisations": [],
-   "places": [
-    "US"
-   ],
-   "reports": 1,
-   "severity": 2,
-   "source": "splash247",
-   "status": "ACTIVE",
-   "url": "https://splash247.com/best-oasis-becomes-second-cash-buyer-to-secure-us-sanctions-clearance/"
   }
  ],
- "events_in_window": 31,
+ "events_in_window": 27,
  "experimental": true,
  "issuance_date": "2026-09-16",
  "model": {
@@ -505,30 +437,30 @@
   "window_days": 30
  },
  "news_adjusted": {
-  "articles_in_window": 913,
-  "as_of": "2026-12-09T22:23:07Z",
+  "articles_in_window": 915,
+  "as_of": "2026-12-12T00:27:06Z",
   "by_group": [
    {
     "group": "geopolitical_shock",
     "label": "Geopolitical events",
     "shift_points": {
-     "down": 6.2,
-     "flat": 12.7,
-     "up": -18.9
+     "down": 4.5,
+     "flat": 8.0,
+     "up": -12.5
     },
     "usual": 0.1104,
-    "value": 0.5152
+    "value": 0.3855
    },
    {
     "group": "maritime_disruption",
     "label": "Disruption at sea",
     "shift_points": {
-     "down": -2.2,
-     "flat": -19.5,
-     "up": 21.7
+     "down": -3.7,
+     "flat": -13.2,
+     "up": 16.9
     },
     "usual": 0.1084,
-    "value": 0.6051
+    "value": 0.5202
    },
    {
     "group": "airspace_disruption",
@@ -545,9 +477,9 @@
     "group": "air_capacity_shock",
     "label": "Air cargo capacity",
     "shift_points": {
-     "down": 1.2,
-     "flat": 6.3,
-     "up": -7.5
+     "down": 1.6,
+     "flat": 5.0,
+     "up": -6.6
     },
     "usual": -0.0837,
     "value": 0.0
@@ -556,9 +488,9 @@
     "group": "cargo_demand_shock",
     "label": "Cargo demand",
     "shift_points": {
-     "down": -0.0,
-     "flat": -1.0,
-     "up": 1.0
+     "down": -0.1,
+     "flat": -0.8,
+     "up": 0.9
     },
     "usual": 0.0133,
     "value": 0.0
@@ -577,14 +509,14 @@
   ],
   "prediction": "UP",
   "probabilities": {
-   "down": 0.2523892966411524,
-   "flat": 0.16737024691677582,
-   "up": 0.5802404564420718
+   "down": 0.2486833909976509,
+   "flat": 0.12831965214551153,
+   "up": 0.6229969568568375
   },
   "shift_points": {
-   "down": -1.1,
-   "flat": -20.1,
-   "up": 21.2
+   "down": -1.4,
+   "flat": -24.0,
+   "up": 25.5
   }
  },
  "official_forecaster": "BL-SEA",
@@ -598,10 +530,10 @@
    "to": "2026-11-05T15:10:10Z"
   },
   "press_splash247": {
-   "articles": 1320,
-   "from": "2026-10-25T19:07:00Z",
-   "retrieved_at": "2026-12-09T22:23:07Z",
-   "to": "2026-12-09T20:00:00Z"
+   "articles": 1346,
+   "from": "2026-10-27T23:55:56Z",
+   "retrieved_at": "2026-12-12T00:27:06Z",
+   "to": "2026-12-11T10:03:51Z"
   }
  },
  "target_period": "2026-09"
