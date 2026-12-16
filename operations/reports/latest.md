@@ -1,12 +1,12 @@
 # AirPulse operations report (daily)
 
-Generated 2026-12-16T02:57:17Z from the run records, the ledgers and the clock. Do not edit: the next run overwrites it.
+Generated 2026-12-16T17:57:02Z from the run records, the ledgers and the clock. Do not edit: the next run overwrites it.
 
 ## Pipeline runs
 
-- Runs on record: 82; started by a scheduler: 79; started by hand: 3.
-- Last run: 2026-12-16T02:54:18Z, started by schedule, exit 2, gate passed.
-- Source fetches on record: 372 by a scheduler, 112 by hand.
+- Runs on record: 83; started by a scheduler: 80; started by hand: 3.
+- Last run: 2026-12-16T17:54:24Z, started by schedule, exit 2, gate passed.
+- Source fetches on record: 375 by a scheduler, 112 by hand.
 
 ## Sources
 
@@ -24,9 +24,9 @@ Generated 2026-12-16T02:57:17Z from the run records, the ledgers and the clock. 
 | Europe import air freight (BoP) price index, every release (BLS IV1311) | FAILED | 2026-10-07T06:11:36Z | 2026-09-16 | 28.5 days | HTTP 403 from https://www.bls.gov/bls/news-release/ximpim.htm; last success 70 days ago |
 | Air Cargo Week headlines | DISABLED | - | - | 3 days |  |
 | Splash247 headlines | DISABLED | - | - | 3 days |  |
-| Air Cargo Week: reported events | FAILED | 2026-11-05T15:26:01Z | 2026-11-05T15:10:10Z | 4 days | HTTPError: HTTP Error 403: Forbidden; last success 40 days ago |
+| Air Cargo Week: reported events | FAILED | 2026-11-05T15:26:01Z | 2026-11-05T15:10:10Z | 4 days | HTTPError: HTTP Error 403: Forbidden; last success 41 days ago |
 | Splash247: reported events | HEALTHY | 2026-12-16T02:56:42Z | 2026-12-15T19:41:00Z | 4 days |  |
-| Hong Kong International Airport flight information | HEALTHY | 2026-12-15T05:24:02Z | 2026-12-14 | 3 days |  |
+| Hong Kong International Airport flight information | HEALTHY | 2026-12-16T17:56:48Z | 2026-12-15 | 3 days |  |
 | European airports, daily movements (EUROCONTROL) | DISABLED | - | - | 14 days |  |
 | US international nonstop departures (US DOT) | HEALTHY | 2026-12-15T05:23:56Z | 2026-06 | 14 days |  |
 | Aircraft positions near airports (adsb.lol) | DISABLED | - | - | 3 days |  |
