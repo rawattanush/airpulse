@@ -10,6 +10,20 @@
  "events": [
   {
    "direction": 1,
+   "event_type": "TRADE_DISRUPTION",
+   "first_reported": "2026-12-15T18:40:55Z",
+   "group": "trade_disruption",
+   "last_reported": "2026-12-15T18:40:55Z",
+   "organisations": [],
+   "places": [],
+   "reports": 1,
+   "severity": 2,
+   "source": "splash247",
+   "status": "ACTIVE",
+   "url": "https://splash247.com/polish-ports-strike-rail-deal-to-boost-hinterland-capacity/"
+  },
+  {
+   "direction": 1,
    "event_type": "PORT_CONGESTION",
    "first_reported": "2026-12-10T01:30:04Z",
    "group": "maritime_disruption",
@@ -395,7 +409,7 @@
    "url": "https://splash247.com/black-sea-drone-attacks-trigger-romanian-fighter-jet-scramble/"
   }
  ],
- "events_in_window": 25,
+ "events_in_window": 26,
  "experimental": true,
  "issuance_date": "2026-09-16",
  "model": {
@@ -406,30 +420,30 @@
   "window_days": 30
  },
  "news_adjusted": {
-  "articles_in_window": 886,
-  "as_of": "2026-12-15T03:32:52Z",
+  "articles_in_window": 926,
+  "as_of": "2026-12-16T02:56:42Z",
   "by_group": [
    {
     "group": "geopolitical_shock",
     "label": "Geopolitical events",
     "shift_points": {
-     "down": 3.9,
-     "flat": 6.8,
-     "up": -10.7
+     "down": 3.7,
+     "flat": 6.5,
+     "up": -10.1
     },
     "usual": 0.1104,
-    "value": 0.347
+    "value": 0.332
    },
    {
     "group": "maritime_disruption",
     "label": "Disruption at sea",
     "shift_points": {
-     "down": -3.9,
-     "flat": -11.5,
-     "up": 15.3
+     "down": -3.8,
+     "flat": -10.6,
+     "up": 14.4
     },
     "usual": 0.1084,
-    "value": 0.4893
+    "value": 0.4681
    },
    {
     "group": "airspace_disruption",
@@ -446,7 +460,7 @@
     "group": "air_capacity_shock",
     "label": "Air cargo capacity",
     "shift_points": {
-     "down": 1.7,
+     "down": 1.8,
      "flat": 4.7,
      "up": -6.4
     },
@@ -478,14 +492,14 @@
   ],
   "prediction": "UP",
   "probabilities": {
-   "down": 0.24773685956197086,
-   "flat": 0.11957964679140427,
-   "up": 0.6326834936466248
+   "down": 0.24853937012543353,
+   "flat": 0.1183782364502192,
+   "up": 0.6330823934243472
   },
   "shift_points": {
    "down": -1.5,
-   "flat": -24.9,
-   "up": 26.4
+   "flat": -25.0,
+   "up": 26.5
   }
  },
  "official_forecaster": "BL-SEA",
@@ -499,10 +513,10 @@
    "to": "2026-11-05T15:10:10Z"
   },
   "press_splash247": {
-   "articles": 1294,
-   "from": "2026-10-30T22:58:31Z",
-   "retrieved_at": "2026-12-15T03:32:52Z",
-   "to": "2026-12-14T21:35:01Z"
+   "articles": 1347,
+   "from": "2026-11-01T11:30:50Z",
+   "retrieved_at": "2026-12-16T02:56:42Z",
+   "to": "2026-12-15T19:41:00Z"
   }
  },
  "target_period": "2026-09"

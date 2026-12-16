@@ -1,7 +1,7 @@
 {
  "feeds": {
   "hkia": {
-   "age_hours": 13.4025,
+   "age_hours": 34.952222222222225,
    "attempts": 304,
    "days_archived": 159,
    "failures_since_last_success": 0,
@@ -19,7 +19,7 @@
    ]
   },
   "positions": {
-   "age_hours": 1692.8233333333333,
+   "age_hours": 1714.3730555555555,
    "attempts": 2,
    "days_archived": null,
    "failures_since_last_success": 0,
@@ -35,7 +35,7 @@
    ]
   }
  },
- "generated": "2026-12-15T05:24:08Z",
+ "generated": "2026-12-16T02:57:07Z",
  "log_intact": true,
  "quality": {
   "checked": {
