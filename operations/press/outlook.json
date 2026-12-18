@@ -10,6 +10,20 @@
  "events": [
   {
    "direction": 1,
+   "event_type": "PORT_CLOSURE",
+   "first_reported": "2026-12-18T09:51:00Z",
+   "group": "maritime_disruption",
+   "last_reported": "2026-12-18T09:51:00Z",
+   "organisations": [],
+   "places": [],
+   "reports": 1,
+   "severity": 2,
+   "source": "splash247",
+   "status": "ACTIVE",
+   "url": "https://splash247.com/steinweg-closes-in-on-italian-terminal-concession/"
+  },
+  {
+   "direction": 1,
    "event_type": "TRADE_DISRUPTION",
    "first_reported": "2026-12-15T18:40:55Z",
    "group": "trade_disruption",
@@ -375,22 +389,6 @@
    "source": "splash247",
    "status": "ENDED",
    "url": "https://splash247.com/transnet-moves-to-ease-durban-port-gridlock-with-extra-berth-ship-diversions/"
-  },
-  {
-   "direction": 1,
-   "event_type": "HORMUZ_DISRUPTION",
-   "first_reported": "2026-11-18T07:42:00Z",
-   "group": "maritime_disruption",
-   "last_reported": "2026-11-18T07:42:00Z",
-   "organisations": [],
-   "places": [
-    "STRAIT_OF_HORMUZ"
-   ],
-   "reports": 1,
-   "severity": 3,
-   "source": "splash247",
-   "status": "ACTIVE",
-   "url": "https://splash247.com/how-the-hormuz-crisis-handed-america-a-lasting-export-advantage/"
   }
  ],
  "events_in_window": 25,
@@ -404,30 +402,30 @@
   "window_days": 30
  },
  "news_adjusted": {
-  "articles_in_window": 941,
-  "as_of": "2026-12-17T14:15:39Z",
+  "articles_in_window": 939,
+  "as_of": "2026-12-18T13:48:12Z",
   "by_group": [
    {
     "group": "geopolitical_shock",
     "label": "Geopolitical events",
     "shift_points": {
      "down": 2.8,
-     "flat": 4.4,
-     "up": -7.3
+     "flat": 4.7,
+     "up": -7.5
     },
     "usual": 0.1104,
-    "value": 0.2755
+    "value": 0.2761
    },
    {
     "group": "maritime_disruption",
     "label": "Disruption at sea",
     "shift_points": {
-     "down": -4.3,
-     "flat": -9.1,
-     "up": 13.4
+     "down": -3.8,
+     "flat": -8.4,
+     "up": 12.2
     },
     "usual": 0.1084,
-    "value": 0.4607
+    "value": 0.4255
    },
    {
     "group": "airspace_disruption",
@@ -445,8 +443,8 @@
     "label": "Air cargo capacity",
     "shift_points": {
      "down": 1.9,
-     "flat": 4.0,
-     "up": -5.9
+     "flat": 4.2,
+     "up": -6.1
     },
     "usual": -0.0837,
     "value": 0.0
@@ -457,7 +455,7 @@
     "shift_points": {
      "down": -0.2,
      "flat": -0.7,
-     "up": 0.8
+     "up": 0.9
     },
     "usual": 0.0133,
     "value": 0.0
@@ -476,14 +474,14 @@
   ],
   "prediction": "UP",
   "probabilities": {
-   "down": 0.24142037221261217,
-   "flat": 0.09894770084154367,
-   "up": 0.6596319269458443
+   "down": 0.24650802470298785,
+   "flat": 0.10626292386459746,
+   "up": 0.6472290514324147
   },
   "shift_points": {
-   "down": -2.2,
-   "flat": -26.9,
-   "up": 29.1
+   "down": -1.7,
+   "flat": -26.2,
+   "up": 27.9
   }
  },
  "official_forecaster": "BL-SEA",
@@ -497,10 +495,10 @@
    "to": "2026-11-05T15:10:10Z"
   },
   "press_splash247": {
-   "articles": 1397,
-   "from": "2026-11-02T06:45:00Z",
-   "retrieved_at": "2026-12-17T14:15:39Z",
-   "to": "2026-12-17T14:00:00Z"
+   "articles": 1403,
+   "from": "2026-11-03T05:57:43Z",
+   "retrieved_at": "2026-12-18T13:48:12Z",
+   "to": "2026-12-18T09:55:00Z"
   }
  },
  "target_period": "2026-09"
