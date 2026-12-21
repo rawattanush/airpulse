@@ -10,6 +10,23 @@
  "events": [
   {
    "direction": 1,
+   "event_type": "PORT_CONGESTION",
+   "first_reported": "2026-12-20T19:42:19Z",
+   "group": "maritime_disruption",
+   "last_reported": "2026-12-20T19:42:19Z",
+   "organisations": [],
+   "places": [
+    "PH",
+    "manila"
+   ],
+   "reports": 1,
+   "severity": 2,
+   "source": "splash247",
+   "status": "ENDED",
+   "url": "https://splash247.com/philippines-moves-to-ease-manila-port-congestion/"
+  },
+  {
+   "direction": 1,
    "event_type": "PORT_CLOSURE",
    "first_reported": "2026-12-18T09:51:00Z",
    "group": "maritime_disruption",
@@ -325,7 +342,7 @@
    "url": "https://splash247.com/offshore-investment-shrugs-off-hormuz-crisis-to-beat-2025-levels/"
   }
  ],
- "events_in_window": 21,
+ "events_in_window": 22,
  "experimental": true,
  "issuance_date": "2026-09-16",
  "model": {
@@ -336,8 +353,8 @@
   "window_days": 30
  },
  "news_adjusted": {
-  "articles_in_window": 856,
-  "as_of": "2026-12-20T13:14:39Z",
+  "articles_in_window": 866,
+  "as_of": "2026-12-21T16:51:02Z",
   "by_group": [
    {
     "group": "geopolitical_shock",
@@ -348,18 +365,18 @@
      "up": -3.1
     },
     "usual": 0.1104,
-    "value": 0.1837
+    "value": 0.1816
    },
    {
     "group": "maritime_disruption",
     "label": "Disruption at sea",
     "shift_points": {
-     "down": -4.3,
-     "flat": -6.3,
-     "up": 10.6
+     "down": -4.2,
+     "flat": -6.2,
+     "up": 10.4
     },
     "usual": 0.1084,
-    "value": 0.4104
+    "value": 0.4057
    },
    {
     "group": "airspace_disruption",
@@ -408,9 +425,9 @@
   ],
   "prediction": "UP",
   "probabilities": {
-   "down": 0.23396574255705802,
-   "flat": 0.07918903120792427,
-   "up": 0.6868452262350176
+   "down": 0.23432636262655532,
+   "flat": 0.07935352015996515,
+   "up": 0.6863201172134796
   },
   "shift_points": {
    "down": -2.9,
@@ -429,10 +446,10 @@
    "to": "2026-11-05T15:10:10Z"
   },
   "press_splash247": {
-   "articles": 1331,
-   "from": "2026-11-05T05:21:34Z",
-   "retrieved_at": "2026-12-20T13:14:39Z",
-   "to": "2026-12-18T09:55:00Z"
+   "articles": 1302,
+   "from": "2026-11-06T08:54:21Z",
+   "retrieved_at": "2026-12-21T16:51:02Z",
+   "to": "2026-12-21T08:06:01Z"
   }
  },
  "target_period": "2026-09"
