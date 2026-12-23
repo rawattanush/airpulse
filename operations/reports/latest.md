@@ -1,11 +1,11 @@
-# AirPulse operations report (daily)
+# AirPulse operations report (monthly)
 
-Generated 2026-12-23T14:52:10Z from the run records, the ledgers and the clock. Do not edit: the next run overwrites it.
+Generated 2026-12-23T16:50:28Z from the run records, the ledgers and the clock. Do not edit: the next run overwrites it.
 
 ## Pipeline runs
 
-- Runs on record: 91; started by a scheduler: 88; started by hand: 3.
-- Last run: 2026-12-23T14:48:41Z, started by schedule, exit 2, gate passed.
+- Runs on record: 92; started by a scheduler: 89; started by hand: 3.
+- Last run: 2026-12-23T16:47:51Z, started by schedule, exit 2, gate passed.
 - Source fetches on record: 406 by a scheduler, 112 by hand.
 
 ## Sources
