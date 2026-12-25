@@ -307,30 +307,30 @@
   "window_days": 30
  },
  "news_adjusted": {
-  "articles_in_window": 832,
-  "as_of": "2026-12-24T14:49:31Z",
+  "articles_in_window": 800,
+  "as_of": "2026-12-25T14:43:59Z",
   "by_group": [
    {
     "group": "geopolitical_shock",
     "label": "Geopolitical events",
     "shift_points": {
      "down": -0.1,
-     "flat": -0.2,
-     "up": 0.4
+     "flat": -0.1,
+     "up": 0.2
     },
     "usual": 0.1104,
-    "value": 0.1022
+    "value": 0.1062
    },
    {
     "group": "maritime_disruption",
     "label": "Disruption at sea",
     "shift_points": {
-     "down": -3.4,
-     "flat": -3.9,
-     "up": 7.3
+     "down": -3.6,
+     "flat": -4.1,
+     "up": 7.7
     },
     "usual": 0.1084,
-    "value": 0.3303
+    "value": 0.3435
    },
    {
     "group": "airspace_disruption",
@@ -349,7 +349,7 @@
     "shift_points": {
      "down": 2.2,
      "flat": 2.8,
-     "up": -5.1
+     "up": -5.0
     },
     "usual": -0.0837,
     "value": 0.0
@@ -379,14 +379,14 @@
   ],
   "prediction": "UP",
   "probabilities": {
-   "down": 0.2321094895002971,
-   "flat": 0.06961840031813585,
-   "up": 0.698272110181567
+   "down": 0.23076578495910105,
+   "flat": 0.0687541076407222,
+   "up": 0.7004801074001767
   },
   "shift_points": {
-   "down": -3.1,
-   "flat": -29.9,
-   "up": 33.0
+   "down": -3.2,
+   "flat": -30.0,
+   "up": 33.2
   }
  },
  "official_forecaster": "BL-SEA",
@@ -400,10 +400,10 @@
    "to": "2026-11-05T15:10:10Z"
   },
   "press_splash247": {
-   "articles": 1317,
-   "from": "2026-11-09T07:00:33Z",
-   "retrieved_at": "2026-12-24T14:49:31Z",
-   "to": "2026-12-24T14:26:22Z"
+   "articles": 1284,
+   "from": "2026-11-10T06:45:41Z",
+   "retrieved_at": "2026-12-25T14:43:59Z",
+   "to": "2026-12-24T15:44:18Z"
   }
  },
  "target_period": "2026-09"
