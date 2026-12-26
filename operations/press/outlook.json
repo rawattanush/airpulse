@@ -264,39 +264,9 @@
    "source": "splash247",
    "status": "ACTIVE",
    "url": "https://splash247.com/durban-terminal-orders-new-equipment-to-tackle-congestion/"
-  },
-  {
-   "direction": 1,
-   "event_type": "IMPORT_RESTRICTION",
-   "first_reported": "2026-11-26T08:42:39Z",
-   "group": "trade_disruption",
-   "last_reported": "2026-11-26T08:42:39Z",
-   "organisations": [],
-   "places": [],
-   "reports": 1,
-   "severity": 2,
-   "source": "splash247",
-   "status": "ACTIVE",
-   "url": "https://splash247.com/washington-opens-fresh-tariff-front-across-14-economies/"
-  },
-  {
-   "direction": 1,
-   "event_type": "PORT_CONGESTION",
-   "first_reported": "2026-11-26T02:00:48Z",
-   "group": "maritime_disruption",
-   "last_reported": "2026-11-26T02:00:48Z",
-   "organisations": [],
-   "places": [
-    "JP"
-   ],
-   "reports": 1,
-   "severity": 2,
-   "source": "splash247",
-   "status": "ACTIVE",
-   "url": "https://splash247.com/japanese-port-congestion-leaves-boxships-stranded-at-berth/"
   }
  ],
- "events_in_window": 19,
+ "events_in_window": 17,
  "experimental": true,
  "issuance_date": "2026-09-16",
  "model": {
@@ -307,30 +277,30 @@
   "window_days": 30
  },
  "news_adjusted": {
-  "articles_in_window": 800,
-  "as_of": "2026-12-25T14:43:59Z",
+  "articles_in_window": 760,
+  "as_of": "2026-12-26T14:08:26Z",
   "by_group": [
    {
     "group": "geopolitical_shock",
     "label": "Geopolitical events",
     "shift_points": {
-     "down": -0.1,
-     "flat": -0.1,
-     "up": 0.2
+     "down": 0.0,
+     "flat": 0.0,
+     "up": -0.1
     },
     "usual": 0.1104,
-    "value": 0.1062
+    "value": 0.1118
    },
    {
     "group": "maritime_disruption",
     "label": "Disruption at sea",
     "shift_points": {
-     "down": -3.6,
-     "flat": -4.1,
-     "up": 7.7
+     "down": -2.8,
+     "flat": -3.5,
+     "up": 6.4
     },
     "usual": 0.1084,
-    "value": 0.3435
+    "value": 0.2982
    },
    {
     "group": "airspace_disruption",
@@ -348,8 +318,8 @@
     "label": "Air cargo capacity",
     "shift_points": {
      "down": 2.2,
-     "flat": 2.8,
-     "up": -5.0
+     "flat": 3.1,
+     "up": -5.3
     },
     "usual": -0.0837,
     "value": 0.0
@@ -379,14 +349,14 @@
   ],
   "prediction": "UP",
   "probabilities": {
-   "down": 0.23076578495910105,
-   "flat": 0.0687541076407222,
-   "up": 0.7004801074001767
+   "down": 0.23883993032812895,
+   "flat": 0.07698228790250561,
+   "up": 0.6841777817693654
   },
   "shift_points": {
-   "down": -3.2,
-   "flat": -30.0,
-   "up": 33.2
+   "down": -2.4,
+   "flat": -29.1,
+   "up": 31.6
   }
  },
  "official_forecaster": "BL-SEA",
@@ -400,9 +370,9 @@
    "to": "2026-11-05T15:10:10Z"
   },
   "press_splash247": {
-   "articles": 1284,
-   "from": "2026-11-10T06:45:41Z",
-   "retrieved_at": "2026-12-25T14:43:59Z",
+   "articles": 1238,
+   "from": "2026-11-11T06:43:28Z",
+   "retrieved_at": "2026-12-26T14:08:26Z",
    "to": "2026-12-24T15:44:18Z"
   }
  },
