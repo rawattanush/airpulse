@@ -1,17 +1,17 @@
 {
  "feeds": {
   "hkia": {
-   "age_hours": 25.727222222222224,
-   "attempts": 340,
+   "age_hours": 27.3025,
+   "attempts": 343,
    "days_archived": 172,
    "failures_since_last_success": 0,
-   "last_attempt": "2026-12-28T17:43:27Z",
+   "last_attempt": "2026-12-28T19:18:00Z",
    "last_failure_reason": null,
-   "last_result": "NEW",
-   "last_success": "2026-12-28T17:43:27Z",
+   "last_result": "UNCHANGED",
+   "last_success": "2026-12-28T19:18:00Z",
    "mode": "RECENT",
    "newest_observation": "2026-12-27T23:59:59+08:00",
-   "scheduled_runs": 243,
+   "scheduled_runs": 246,
    "triggers": [
     "manual",
     "manual-dispatch",
@@ -19,7 +19,7 @@
    ]
   },
   "positions": {
-   "age_hours": 2017.1480555555556,
+   "age_hours": 2018.7233333333334,
    "attempts": 2,
    "days_archived": null,
    "failures_since_last_success": 0,
@@ -35,7 +35,7 @@
    ]
   }
  },
- "generated": "2026-12-28T17:43:37Z",
+ "generated": "2026-12-28T19:18:08Z",
  "log_intact": true,
  "quality": {
   "checked": {
