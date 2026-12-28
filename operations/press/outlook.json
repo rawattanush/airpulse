@@ -188,23 +188,9 @@
    "source": "splash247",
    "status": "ACTIVE",
    "url": "https://splash247.com/somali-pirates-abandon-hijacked-boxship-off-yemen/"
-  },
-  {
-   "direction": 1,
-   "event_type": "PORT_CONGESTION",
-   "first_reported": "2026-11-28T05:57:00Z",
-   "group": "maritime_disruption",
-   "last_reported": "2026-11-28T05:57:00Z",
-   "organisations": [],
-   "places": [],
-   "reports": 1,
-   "severity": 2,
-   "source": "splash247",
-   "status": "ENDED",
-   "url": "https://splash247.com/vigo-opens-inland-logistics-facility-to-ease-vehicle-terminal-congestion/"
   }
  ],
- "events_in_window": 13,
+ "events_in_window": 12,
  "experimental": true,
  "issuance_date": "2026-09-16",
  "model": {
@@ -215,8 +201,8 @@
   "window_days": 30
  },
  "news_adjusted": {
-  "articles_in_window": 721,
-  "as_of": "2026-12-27T14:29:13Z",
+  "articles_in_window": 726,
+  "as_of": "2026-12-28T17:42:56Z",
   "by_group": [
    {
     "group": "geopolitical_shock",
@@ -224,10 +210,10 @@
     "shift_points": {
      "down": 0.1,
      "flat": 0.2,
-     "up": -0.4
+     "up": -0.3
     },
     "usual": 0.1104,
-    "value": 0.1179
+    "value": 0.1171
    },
    {
     "group": "maritime_disruption",
@@ -235,10 +221,10 @@
     "shift_points": {
      "down": -1.7,
      "flat": -2.3,
-     "up": 4.0
+     "up": 3.9
     },
     "usual": 0.1084,
-    "value": 0.224
+    "value": 0.2225
    },
    {
     "group": "airspace_disruption",
@@ -287,9 +273,9 @@
   ],
   "prediction": "UP",
   "probabilities": {
-   "down": 0.2512704928725099,
-   "flat": 0.09132036805343816,
-   "up": 0.657409139074052
+   "down": 0.2513705109029467,
+   "flat": 0.09134107704200742,
+   "up": 0.6572884120550458
   },
   "shift_points": {
    "down": -1.2,
@@ -308,10 +294,10 @@
    "to": "2026-11-05T15:10:10Z"
   },
   "press_splash247": {
-   "articles": 1200,
-   "from": "2026-11-12T06:30:52Z",
-   "retrieved_at": "2026-12-27T14:29:13Z",
-   "to": "2026-12-24T15:44:18Z"
+   "articles": 1160,
+   "from": "2026-11-13T09:50:00Z",
+   "retrieved_at": "2026-12-28T17:42:56Z",
+   "to": "2026-12-28T17:32:48Z"
   }
  },
  "target_period": "2026-09"
