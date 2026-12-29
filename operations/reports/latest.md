@@ -1,12 +1,12 @@
-# AirPulse operations report (weekly)
+# AirPulse operations report (daily)
 
-Generated 2026-12-28T19:18:24Z from the run records, the ledgers and the clock. Do not edit: the next run overwrites it.
+Generated 2026-12-29T15:46:52Z from the run records, the ledgers and the clock. Do not edit: the next run overwrites it.
 
 ## Pipeline runs
 
-- Runs on record: 98; started by a scheduler: 95; started by hand: 3.
-- Last run: 2026-12-28T19:14:55Z, started by schedule, exit 2, gate passed.
-- Source fetches on record: 435 by a scheduler, 112 by hand.
+- Runs on record: 99; started by a scheduler: 96; started by hand: 3.
+- Last run: 2026-12-29T15:43:51Z, started by schedule, exit 2, gate passed.
+- Source fetches on record: 436 by a scheduler, 112 by hand.
 
 ## Sources
 
@@ -24,8 +24,8 @@ Generated 2026-12-28T19:18:24Z from the run records, the ledgers and the clock. 
 | Europe import air freight (BoP) price index, every release (BLS IV1311) | FAILED | 2026-10-07T06:11:36Z | 2026-09-16 | 28.5 days | HTTP 403 from https://www.bls.gov/bls/news-release/ximpim.htm; last success 83 days ago |
 | Air Cargo Week headlines | DISABLED | - | - | 3 days |  |
 | Splash247 headlines | DISABLED | - | - | 3 days |  |
-| Air Cargo Week: reported events | FAILED | 2026-11-05T15:26:01Z | 2026-11-05T15:10:10Z | 4 days | HTTPError: HTTP Error 403: Forbidden; last success 53 days ago |
-| Splash247: reported events | HEALTHY | 2026-12-28T17:42:56Z | 2026-12-28T17:32:48Z | 4 days |  |
+| Air Cargo Week: reported events | FAILED | 2026-11-05T15:26:01Z | 2026-11-05T15:10:10Z | 4 days | HTTPError: HTTP Error 403: Forbidden; last success 54 days ago |
+| Splash247: reported events | HEALTHY | 2026-12-29T15:46:18Z | 2026-12-28T17:57:07Z | 4 days |  |
 | Hong Kong International Airport flight information | HEALTHY | 2026-12-28T19:18:00Z | 2026-12-27 | 3 days |  |
 | European airports, daily movements (EUROCONTROL) | DISABLED | - | - | 14 days |  |
 | US international nonstop departures (US DOT) | HEALTHY | 2026-12-28T19:17:56Z | 2026-06 | 14 days |  |

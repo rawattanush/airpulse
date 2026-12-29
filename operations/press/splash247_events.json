@@ -1,86 +1,6 @@
 {
  "articles": [
   {
-   "article_id": "splash247:251163",
-   "mentions": [],
-   "published_utc": "2026-11-13T09:50:00Z",
-   "source_id": "splash247",
-   "text_hash": "a8c16d5613c808374b951dd71883fb1265183ac97f7c803e25a1bda89181b1c7",
-   "url": "https://splash247.com/bw-lpg-scores-another-lucrative-avance-vlgc-flip/"
-  },
-  {
-   "article_id": "splash247:251158",
-   "mentions": [],
-   "published_utc": "2026-11-13T10:07:00Z",
-   "source_id": "splash247",
-   "text_hash": "46e8b2da700568a7ff51bdd260f698410872e7cf2e1a82725b2de9586cfb1790",
-   "url": "https://splash247.com/from-ocean-liner-to-artificial-reef-a-warning-for-container-shipping/"
-  },
-  {
-   "article_id": "splash247:251166",
-   "mentions": [],
-   "published_utc": "2026-11-13T10:07:01Z",
-   "source_id": "splash247",
-   "text_hash": "144984b19470e9d1baa235eee0370eb67f05934ad6ed975f3f11743fda6a475b",
-   "url": "https://splash247.com/gulftainer-and-msc-team-up-on-new-jakarta-box-terminal/"
-  },
-  {
-   "article_id": "splash247:251183",
-   "mentions": [],
-   "published_utc": "2026-11-13T22:58:00Z",
-   "source_id": "splash247",
-   "text_hash": "86096b06f342e599e9abe4224a85a158c653f8cdfae1511e1fb48bec791eb34d",
-   "url": "https://splash247.com/socep-advances-58m-constanta-terminal-upgrade/"
-  },
-  {
-   "article_id": "splash247:251181",
-   "mentions": [],
-   "published_utc": "2026-11-13T23:54:00Z",
-   "source_id": "splash247",
-   "text_hash": "54f03cf3e925bdf099dcbcff805dbe4b96d7f3bcc4849a3451537c598e2f3e02",
-   "url": "https://splash247.com/blyth-unveils-264m-port-expansion-programme/"
-  },
-  {
-   "article_id": "splash247:251169",
-   "mentions": [],
-   "published_utc": "2026-11-14T00:58:11Z",
-   "source_id": "splash247",
-   "text_hash": "f6532c909fbdbcdf6f5871891e5fd91f81e7fb281eb15dd99f34144ff3eeaab1",
-   "url": "https://splash247.com/tanker-sinks-river-cruise-ship-in-new-orleans-collision/"
-  },
-  {
-   "article_id": "splash247:251186",
-   "mentions": [],
-   "published_utc": "2026-11-14T05:40:24Z",
-   "source_id": "splash247",
-   "text_hash": "6eadab4b25ce11b28ada3f47e4314befbdf4880144157685ca410c5f3bc34544",
-   "url": "https://splash247.com/nigeria-breaks-ground-on-3-5bn-bakassi-deepwater-port/"
-  },
-  {
-   "article_id": "splash247:251188",
-   "mentions": [],
-   "published_utc": "2026-11-14T05:46:10Z",
-   "source_id": "splash247",
-   "text_hash": "1f53ac172a159e4a543b02b12f10962eaeaf0372d2ba6763548d44e6c75e27f5",
-   "url": "https://splash247.com/eu-clears-316m-hamburg-quay-reconstruction-aid/"
-  },
-  {
-   "article_id": "splash247:251190",
-   "mentions": [],
-   "published_utc": "2026-11-14T05:51:17Z",
-   "source_id": "splash247",
-   "text_hash": "60bd86906c355e92d7bfeda3845bdbfc8ec820b460e8279289e24cc51d8e3992",
-   "url": "https://splash247.com/mexicos-puerto-del-norte-begins-exports-as-expansion-plans-emerge/"
-  },
-  {
-   "article_id": "splash247:251193",
-   "mentions": [],
-   "published_utc": "2026-11-14T05:54:05Z",
-   "source_id": "splash247",
-   "text_hash": "254008e7c02cda2059cb6c16fbf7419d0855f0d6624aa1828204399598c1a2a6",
-   "url": "https://splash247.com/argentina-grants-incentives-to-1-85bn-bahia-blanca-export-project/"
-  },
-  {
    "article_id": "splash247:251199",
    "mentions": [],
    "published_utc": "2026-11-14T08:42:19Z",
@@ -10250,13 +10170,21 @@
    "source_id": "splash247",
    "text_hash": "cc7bef1b0110f06442af609c4e8aefdf8e95f8a43a219ce0059e5e228f53b9c3",
    "url": "https://splash247.com/sihanoukville-sets-may-opening-for-new-container-terminal/"
+  },
+  {
+   "article_id": "splash247:254361",
+   "mentions": [],
+   "published_utc": "2026-12-28T17:57:07Z",
+   "source_id": "splash247",
+   "text_hash": "e3a072c7767071b5bb8fe5c6c9fd2c15bdd133116f53fae08411828fa125c2c9",
+   "url": "https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation/"
   }
  ],
- "from": "2026-11-13T09:50:00Z",
- "retrieved_at": "2026-12-28T17:42:56Z",
+ "from": "2026-11-14T08:42:19Z",
+ "retrieved_at": "2026-12-29T15:46:18Z",
  "schema": "PRESS-1",
- "sha256": "def832e763d5ab35a356919506dae0092734b999e5381e9cb4c0b991af6c4791",
+ "sha256": "eda89fc5c72c9e86fffb046ad5f2f84b443ef9beec9707b141b9704eaad713bb",
  "source": "press_splash247",
- "to": "2026-12-28T17:32:48Z",
+ "to": "2026-12-28T17:57:07Z",
  "window_days": 45
 }
