@@ -1,9 +1,9 @@
 {
  "source_id": "SRC-01",
  "url": "https://www.eia.gov/dnav/pet/hist_xls/EER_EPJK_PF4_RGC_DPGd.xls",
- "retrieved_at": "2026-12-24T14:48:06Z",
- "sha256": "a29c977d752e2272d203feab15f86a3e92c7464c17207efdb16cc388270b7bc3",
+ "retrieved_at": "2026-12-31T15:14:43Z",
+ "sha256": "0addda8ebed226a4f8ee467d61f0ff09a2de18b6d984a21ca56e3d6d752e6207",
  "http_status": 200,
- "bytes": 136845,
- "note": "operational refresh (OPS-1.0): spreadsheet 1eb34d4c0ea827ef kept as operations/raw/eia_jet_fuel/20261224T144806Z_1eb34d4c0ea8.xls.gz and written as observation_date,value; previous file 916399dc1a1a5287"
+ "bytes": 136913,
+ "note": "operational refresh (OPS-1.0): spreadsheet e3081ceb04f59868 kept as operations/raw/eia_jet_fuel/20261231T151443Z_e3081ceb04f5.xls.gz and written as observation_date,value; previous file a29c977d752e2272"
 }
